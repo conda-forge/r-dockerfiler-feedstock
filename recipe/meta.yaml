@@ -1,4 +1,4 @@
-{% set version = "1.0.0" %}
+{% set version = "1.0.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/dockerfiler_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/dockerfiler/dockerfiler_{{ version }}.tar.gz
-  sha256: 69c1733304be84fa65b97d5e22127ac712201d1b272f9fcafdc82149935095a8
+  sha256: 118cfa0561c07055ce6fee0ee828f11434129e8c3b50e1d8e5c0e36aad61be98
 
 build:
   number: 0
