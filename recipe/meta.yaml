@@ -3,7 +3,7 @@
 
 package:
   name: r-dockerfiler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 118cfa0561c07055ce6fee0ee828f11434129e8c3b50e1d8e5c0e36aad61be98
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
